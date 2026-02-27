@@ -1,0 +1,13 @@
+{
+  "plugins": {
+    "figma": {
+      "enabled": true
+    },
+    "posthog": {
+      "enabled": true
+    },
+    "amplitude-analysis": {
+      "enabled": true
+    }
+  }
+}

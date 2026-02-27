@@ -1,0 +1,8 @@
+# Local dev
+.env
+app.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env.local
